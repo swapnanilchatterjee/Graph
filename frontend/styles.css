@@ -1,0 +1,15 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+#mynetwork {
+    width: 100%;
+    height: 600px;
+    border: 1px solid #ccc;
+}
+.alert {
+    border: 1px solid red;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #fee;
+}
